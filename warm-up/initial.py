@@ -21,3 +21,20 @@ print(""" Downloads\\\my-data\\\customer.csv """)
 # print -> """Hello""" '''World''' "!!!"
 print(' \"\"\"Hello\"\"\" \'\'\'World\'\'\' \"!!!\"')
 print(""" \"\"\"Hello\"\"\" \'\'\'World\'\'\' "!!!\" """)
+
+#### Escape Sequence
+
+# I am an data engineer
+# Skills
+#   - Python
+#   - SQL
+#   - Spark
+print("""
+I am an data engineer
+ Skills
+   - Python
+   - SQL
+   - Spark
+""")
+# Another way
+print("I am an data engineer \nSkills\n\t- Python \n\t- SQL \n\t- Spark")
