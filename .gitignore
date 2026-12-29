@@ -1,0 +1,144 @@
+
+# ==============================
+# PyCharm / JetBrains IDE
+# ==============================
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ==============================
+# Python Cache
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+.Python
+
+# ==============================
+# Virtual Environments
+# ==============================
+venv/
+.venv/
+env/
+ENV/
+virtualenv/
+.python-version
+
+# ==============================
+# Distribution / Packaging
+# ==============================
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# ==============================
+# Testing / Coverage
+# ==============================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+test-results/
+coverage.xml
+
+# ==============================
+# Type Checking / Linting
+# ==============================
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ==============================
+# Logs / Temporary Files
+# ==============================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# ==============================
+# Environment Variables / Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+!.env.sample
+secrets/
+*.pem
+*.key
+credentials.json
+service-account.json
+
+# ==============================
+# Database Files
+# ==============================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==============================
+# OS Generated Files
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# Python Build / Runtime
+# ==============================
+pip-log.txt
+pip-delete-this-directory.txt
+.python_history
+
+# ==============================
+# Machine Learning / AI Artifacts
+# ==============================
+mlruns/
+mlartifacts/
+wandb/
+.tensorboard/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.keras
+*.onnx
+*.safetensors
+
+# ==============================
+# Data Science Generated Files
+# ==============================
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.joblib
+
+# ==============================
+# Large Datasets (Review Before Committing)
+# ==============================
+data/raw/
+data/external/
+datasets/
