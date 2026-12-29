@@ -19,4 +19,5 @@ print(""" Downloads\my-data\customer.csv """)
 # print -> Downloads\\my-data\\customer.csv
 print(""" Downloads\\\my-data\\\customer.csv """)
 # print -> """Hello""" '''World''' "!!!"
+print(' \"\"\"Hello\"\"\" \'\'\'World\'\'\' \"!!!\"')
 print(""" \"\"\"Hello\"\"\" \'\'\'World\'\'\' "!!!\" """)
